@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1762710720 source:d:\education\compiler design\compiler lab\file_reading_from_problem04\identifier.cpp
+	<bits/stdc++.h>
+
+1762710767 source:d:\education\compiler design\compiler lab\file_reading_from_problem04\main.cpp
+	<bits/stdc++.h>
+	"identifier.h"
+
+1762710733 d:\education\compiler design\compiler lab\file_reading_from_problem04\identifier.h
+
